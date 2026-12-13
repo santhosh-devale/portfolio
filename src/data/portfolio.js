@@ -10,18 +10,18 @@ export const profile = {
   github: 'https://github.com/santhosh-devale',
   linkedin: 'https://linkedin.com',
   status: 'Open to work',
-  tagline: 'Healthcare technology professional with 4+ years experience bridging clinical operations and digital systems. Currently leading field support operations as Field Solution Manager at 10BedICU, overseeing CARE 3.0 HMIS deployment across 43+ government hospitals in Karnataka.',
+  tagline: 'Healthcare technology professional with 4+ years experience bridging clinical operations and digital systems. Currently driving TeleICU and CARE HMIS implementation as Field Solution Manager at 10BedICU, from hospital readiness and onboarding to go-live and adoption, across 190+ government hospitals in Karnataka.',
   about: [
     'With over 4 years in health-tech, I specialise in deploying and supporting TeleICU and HMIS systems in government hospitals across Karnataka — translating complex clinical workflows into intuitive digital experiences for doctors, nurses, and administrators.',
     'My work combines hands-on field training, technical troubleshooting, UI design, and web development. I am fluent in React/TypeScript and design tools like Figma, and I bridge the gap between product teams and clinical end-users effectively.',
   ],
-  chips: ['Healthcare IT', 'TeleICU Systems', 'React.js', 'UI/UX Design', 'Tech Training', 'Clinical Workflows'],
+  chips: ['Healthcare IT', 'TeleICU Systems', 'HMIS Implementation', 'React.js', 'UI/UX Design', 'Tech Training', 'Clinical Workflows'],
   languages: 'Kannada · English · Hindi · Telugu · Marathi',
 };
 
 export const stats = [
   { num: 4, suffix: '+', label: '// Years_Experience' },
-  { num: 43, suffix: '+', label: '// Hospitals_Supported' },
+  { num: 190, suffix: '+', label: '// Hospitals_Supported' },
   { num: 2, suffix: '', label: '// TeleICU_HMIS_Products' },
   { num: 5, suffix: '', label: '// Languages_Spoken' },
 ];
@@ -30,6 +30,7 @@ export const typedPhrases = [
   'TeleICU | Field Solution Manager',
   'Healthcare IT Professional',
   'React / TypeScript Developer',
+  'TeleICU & HMIS Implementation',
   'Field Operations Leader',
   'Clinical Workflow Specialist',
 ];
@@ -40,15 +41,18 @@ export const experience = [
     org: '10BedICU · eGov Foundation',
     period: 'Apr 2026 – Present',
     badges: ['Current', 'Promoted'],
-    client: 'HFWS, Govt. of Karnataka · CARE 3.0 WMS',
+    client: 'HFWS, Govt. of Karnataka · CARE 3.0 TeleICU & HMIS',
     bullets: [
-      'Promoted from Hub Engineer to Field Solution Manager — overseeing field operations and support delivery across multiple hospital hubs in Karnataka.',
-      'Lead and coordinate field support teams, ensuring timely resolution of TeleICU and HMIS issues across government hospitals.',
-      'Manage end-to-end support workflows: escalation handling, SLA tracking, and on-ground team coordination.',
-      'Act as primary point of contact between hospital staff, district teams, and the central product/engineering team.',
-      'Drive continuous improvement in training quality, field processes, and stakeholder communication.',
+      'Promoted from Hub Engineer to Field Solution Manager, driving TeleICU and CARE HMIS implementation across government hospitals in Karnataka.',
+      'Drive implementation and operational continuity across the 43 TeleICU pilot hospitals, and plan the scale-up to new facilities: phasing, resources, infrastructure and timelines.',
+      'Lead hospital readiness and onboarding: infrastructure and connectivity assessments, gap closure, facility and master data configuration, user and role setup, staging validation and go-live clearance.',
+      'Coordinate CARE HMIS deployment and guide HMIS Coordinators through implementation, go-live and post-go-live adoption.',
+      'Coordinate with the State Health Department, district officers, hospital authorities and internal teams; run monthly programme reviews and track risks, dependencies and action points to closure.',
+      'Support clinical workflow adoption and the CARE referral workflow, including ICU bed availability, facility categorisation (L1/L2/L3) and transfer tracking.',
+      'Bridge field and product teams: document requirements and issues, run UAT on new features and fixes, and coordinate FHIR, SNOMED CT, LOINC and HL7 requirements.',
+      'Prepare progress reports and operational data analysis for government and internal stakeholders, and document implementation learnings for other state teams.',
     ],
-    tags: ['Field Operations', 'SLA Management', 'Stakeholder Comms', 'CARE 3.0'],
+    tags: ['Programme Implementation', 'TeleICU Scale-Up', 'CARE HMIS', 'Facility Onboarding', 'Stakeholder Coordination', 'UAT'],
     current: true,
   },
   {
@@ -86,12 +90,12 @@ export const experience = [
 ];
 
 export const projects = [
+  { name: 'Care Survey', lang: 'TypeScript', langColor: '#3178c6', desc: 'Phone and desktop survey app for tracking ICU form completion in CARE, with a hospital performance dashboard.', stars: null, fork: null },
+  { name: 'Care Status Wall', lang: 'JavaScript', langColor: '#f7df1e', desc: 'A status wall that gives an at-a-glance view of CARE deployment status across hospitals.', stars: null, fork: null },
+  { name: 'My Finance Tracker', lang: 'JavaScript', langColor: '#f7df1e', desc: 'A personal finance app to track income, expenses, savings and budgets in a simple, organized way.', stars: null, fork: null },
   { name: 'DHB', lang: 'JavaScript', langColor: '#f7df1e', desc: 'A hospital operations dashboard and monitoring experience for digital health teams.', stars: null, fork: null },
   { name: 'Fhir Dental Demo Backend', lang: 'JavaScript', langColor: '#f7df1e', desc: 'Backend services for a FHIR-based dental demo application.', stars: null, fork: null },
   { name: 'Fhir Dental Demo Front End', lang: 'JavaScript', langColor: '#f7df1e', desc: 'Frontend experience for a FHIR-powered dental demo user interface.', stars: null, fork: null },
-  { name: 'Pupilfirst', lang: 'Ruby', langColor: '#cc342d', desc: 'A learning management system for asynchronous online schools with task-based workflows.', stars: null, fork: 'pupilfirst/pupilfirst' },
-  { name: 'Ohcnetwork / Care Fe', lang: 'TypeScript', langColor: '#3178c6', desc: 'Care is a Digital Public Good enabling TeleICU and decentralised healthcare capacity management.', stars: 601, fork: null },
-  { name: '10bedicu / Care Fe', lang: 'TypeScript', langColor: '#3178c6', desc: 'Forked from ohcnetwork/care_fe with a deployment-ready TeleICU interface.', stars: 2, fork: 'ohcnetwork/care_fe' },
 ];
 
 export const skills = [
@@ -137,7 +141,10 @@ export const skills = [
 export const domainExpertise = [
   'Clinical Workflow Analysis', 'TeleICU Implementation', 'End-User Training',
   'Technical Documentation', 'Field Support', 'ABHA Integration',
-  'Hospital Operations', 'Stakeholder Communication', 'Webflow', 'Video Editing',
+  'Hospital Operations', 'Stakeholder Communication', 'Programme Implementation',
+  'Facility Readiness & Onboarding', 'Referral Workflows', 'FHIR / SNOMED CT / HL7',
+  'UAT & Product Testing', 'Risk & Dependency Management', 'Programme Reporting',
+  'Webflow', 'Video Editing',
 ];
 
 export const education = [
